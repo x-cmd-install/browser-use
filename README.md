@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+Browser Use: open source browser agent infrastructure
 
 [![x-cmd/install — browser-use Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/browser-use.svg)](https://x-cmd.com/install/browser-use)
 
@@ -14,14 +14,14 @@ x install browser-use
 
 ## Code insight
 
-Total: **30,613** lines of code across **83** files in the top 5 languages.
+Total: **30,614** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 30,086 | 620 | 5,397 | 76 |
 | Sh | 216 | 56 | 40 | 3 |
 | Dockerfile | 139 | 49 | 27 | 1 |
-| Toml | 112 | 9 | 17 | 1 |
+| Toml | 113 | 10 | 17 | 1 |
 | Json | 56 | 0 | 0 | 2 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **30,613** lines of code across **83** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.0.9` (2026-11-26)
-- **Last commit**: 2026-11-27
+- **Latest**: `1.0.10` (2026-11-30)
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 122,314 · **Forks**: 13,692 · **Open issues**: 1,768 · **Contributors**: 359
+- **Stars**: 122,384 · **Forks**: 13,696 · **Open issues**: 1,767 · **Contributors**: 359
 
 ## Totals (cumulative)
 
-- **Releases**: 158 · **Merged PRs**: 2039 · **Open PRs**: 415 · **Closed issues**: 1585 · **Open issues**: 183 · **Commits**: 11097
+- **Releases**: 159 · **Merged PRs**: 2042 · **Open PRs**: 413 · **Closed issues**: 1584 · **Open issues**: 183 · **Commits**: 11104
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 17 | 39 | 171 | 5 | 36 | 1005 |
-| last60d | 2026-09-30 | 21 | 76 | 329 | 12 | 72 | 1340 |
-| 90d | 2026-08-31 | 23 | 103 | 390 | 28 | 115 | 1425 |
-| last180d | 2026-06-02 | 32 | 248 | 409 | 87 | 149 | 1994 |
-| 360d | 2025-12-04 | 57 | 546 | 410 | 303 | 183 | 3706 |
-| last720d | 2024-12-09 | 100 | 1992 | 410 | 1553 | 183 | 10646 |
+| 30d | 2026-10-31 | 18 | 42 | 163 | 5 | 35 | 1015 |
+| last60d | 2026-10-01 | 22 | 78 | 330 | 12 | 70 | 1350 |
+| 90d | 2026-09-01 | 24 | 103 | 389 | 24 | 111 | 1435 |
+| last180d | 2026-06-03 | 33 | 251 | 412 | 87 | 149 | 2004 |
+| 360d | 2025-12-05 | 58 | 549 | 413 | 301 | 183 | 3716 |
+| last720d | 2024-12-10 | 100 | 1995 | 413 | 1552 | 183 | 10652 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for browser-use lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:10:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:19:14Z._
