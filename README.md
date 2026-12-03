@@ -14,11 +14,11 @@ x install browser-use
 
 ## Code insight
 
-Total: **30,614** lines of code across **83** files in the top 5 languages.
+Total: **30,981** lines of code across **83** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 30,086 | 620 | 5,397 | 76 |
+| Python | 30,453 | 635 | 5,478 | 76 |
 | Sh | 216 | 56 | 40 | 3 |
 | Dockerfile | 139 | 49 | 27 | 1 |
 | Toml | 113 | 10 | 17 | 1 |
@@ -32,27 +32,27 @@ Total: **30,614** lines of code across **83** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.0.10` (2026-11-30)
-- **Last commit**: 2026-11-30
+- **Latest**: `1.0.11` (2026-12-02)
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 122,492 · **Forks**: 13,713 · **Open issues**: 1,767 · **Contributors**: 359
+- **Stars**: 122,602 · **Forks**: 13,724 · **Open issues**: 1,766 · **Contributors**: 359
 
 ## Totals (cumulative)
 
-- **Releases**: 159 · **Merged PRs**: 2042 · **Open PRs**: 417 · **Closed issues**: 1585 · **Open issues**: 182 · **Commits**: 11104
+- **Releases**: 160 · **Merged PRs**: 2046 · **Open PRs**: 418 · **Closed issues**: 1590 · **Open issues**: 176 · **Commits**: 11126
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 18 | 42 | 161 | 5 | 34 | 1015 |
-| last60d | 2026-10-02 | 22 | 74 | 332 | 12 | 65 | 1350 |
-| 90d | 2026-09-02 | 24 | 102 | 393 | 25 | 110 | 1435 |
-| last180d | 2026-06-04 | 33 | 251 | 416 | 88 | 147 | 2004 |
-| 360d | 2025-12-06 | 58 | 548 | 417 | 300 | 182 | 3716 |
-| last720d | 2024-12-11 | 100 | 1995 | 417 | 1550 | 182 | 10650 |
+| 30d | 2026-11-03 | 19 | 46 | 160 | 2 | 31 | 1054 |
+| last60d | 2026-10-04 | 23 | 77 | 329 | 12 | 60 | 1389 |
+| 90d | 2026-09-04 | 25 | 98 | 394 | 27 | 105 | 1474 |
+| last180d | 2026-06-06 | 34 | 254 | 416 | 92 | 140 | 2043 |
+| 360d | 2025-12-08 | 59 | 550 | 418 | 303 | 176 | 3755 |
+| last720d | 2024-12-13 | 100 | 1999 | 418 | 1554 | 176 | 10672 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for browser-use lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:57:42Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:29:14Z._
