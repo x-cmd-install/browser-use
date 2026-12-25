@@ -7,7 +7,7 @@ about:
   latestVersion: "1.0.12"
   latestRelease: "1.0.12"
   latestPrerelease: "1.0.8rc1"
-  collectedAt: 2026-12-24T07:08:51Z
+  collectedAt: 2026-12-25T07:21:15Z
 timeline:
   created: 2024-10-31
   lastCommit: 2026-12-16
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-08
   lastPrerelease: 2026-11-20
 popularity:
-  star: 124235
-  watcher: 474
-  fork: 13951
+  star: 124303
+  watcher: 475
+  fork: 13960
   release: 161
   contributor: 358
-  pullRequest: 4446
-  issue: 1787
+  pullRequest: 4460
+  issue: 1788
 language:
   Python: 1742838
   Dockerfile: 10120
@@ -29,63 +29,63 @@ language:
 totalBytes: 1762472
 recent:
   last30d:
-    since: 2026-11-24
+    since: 2026-11-25
     release: 4
-    mergedPR: 19
-    openPR: 149
+    mergedPR: 18
+    openPR: 159
     closedIssue: 1
-    openIssue: 31
+    openIssue: 30
     commit: 80
   last60d:
-    since: 2026-10-25
+    since: 2026-10-26
     release: 21
-    mergedPR: 60
-    openPR: 310
-    closedIssue: 6
-    openIssue: 62
+    mergedPR: 59
+    openPR: 319
+    closedIssue: 5
+    openIssue: 61
     commit: 1343
   last90d:
-    since: 2026-09-25
+    since: 2026-09-26
     release: 24
     mergedPR: 95
-    openPR: 396
+    openPR: 406
     closedIssue: 12
-    openIssue: 100
+    openIssue: 101
     commit: 1493
   last180d:
-    since: 2026-06-27
+    since: 2026-06-28
     release: 32
     mergedPR: 243
-    openPR: 445
+    openPR: 459
     closedIssue: 109
-    openIssue: 136
+    openIssue: 137
     commit: 2042
   last360d:
-    since: 2025-12-29
+    since: 2025-12-30
     release: 57
     mergedPR: 524
-    openPR: 446
-    closedIssue: 300
-    openIssue: 175
+    openPR: 460
+    closedIssue: 297
+    openIssue: 176
     commit: 3726
   last720d:
-    since: 2025-01-03
+    since: 2025-01-04
     release: 100
     mergedPR: 1999
-    openPR: 446
-    closedIssue: 1549
-    openIssue: 175
-    commit: 10688
+    openPR: 460
+    closedIssue: 1548
+    openIssue: 176
+    commit: 10687
 total:
   release: 161
   mergedPR: 2057
-  openPR: 446
+  openPR: 460
   closedIssue: 1612
-  openIssue: 175
+  openIssue: 176
   commit: 11170
 ---
 path: /home/runner/.x-repo/github.com/browser-use/browser-use
-collectedAt: 2026-12-24T07:08:58Z
+collectedAt: 2026-12-25T07:21:23Z
 loc:
   Python:
     code: 31142
