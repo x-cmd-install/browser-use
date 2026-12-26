@@ -40,5 +40,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/browser-use/browser-use/tarball/1.0.12",
   "zipball_url": "https://api.github.com/repos/browser-use/browser-use/zipball/1.0.12",
-  "body": "**Stealth browser infrastructure for AI agents.**\n\n- The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611).\n- browser-harness 0.1.16: CLI usage events carry sizes only, background-tab screenshots on cloud browsers, opt-in CDP deny list.\n- Bedrock strict-tool fix for OpenRouter models (#6600).\n- README, PyPI summary and MCP registry lead with the new positioning.\n\nInstall: `pip install 'browser-use==1.0.12'`\n"
+  "body": "**Stealth browser infrastructure for AI agents.**\n\n- The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611).\n- browser-harness 0.1.16: CLI usage events carry sizes only, background-tab screenshots on cloud browsers, opt-in CDP deny list.\n- Bedrock strict-tool fix for OpenRouter models (#6600).\n- README, PyPI summary and MCP registry lead with the new positioning.\n\nInstall: `pip install 'browser-use==1.0.12'`\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/browser-use/browser-use/releases/474360413/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 1,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
